@@ -1,0 +1,18 @@
+/* src/index.css */
+:root {
+  width: 100%;
+}
+
+body {
+  margin: 0;
+  display: block; /* Прибираємо flex, якщо він там був */
+  width: 100%;
+  min-width: 100vw;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
